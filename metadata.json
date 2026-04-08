@@ -1,0 +1,8 @@
+{
+  "name": "Protect & Alert: Elephant Conflict Manager",
+  "description": "A high-fidelity community-based alert system for managing human-elephant conflict. Features offline-first reporting, real-time safety alerts, and AI-powered safety guidelines.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ]
+}
